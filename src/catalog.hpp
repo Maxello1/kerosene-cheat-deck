@@ -21,7 +21,7 @@ inline constexpr Section sections[] = {
     {Group::Water, "Air & Water", "Planes, boats, a helicopter and a flamingo."},
     {Group::World, "Time & Weather", "Control daylight, the clock and weather."},
     {Group::Filters, "Screen Filters", "Change the view. Enter the code again to remove a filter."},
-    {Group::Hidden, "Hidden Cheat", "Super Jump is in the game data but absent from Progress. It may have no effect."},
+    {Group::Hidden, "Hidden Cheat", "Super Jump had no effect in VODKA testing. It is separate from the 61 standard cheats."},
 };
 
 struct Cheat {
@@ -165,7 +165,7 @@ inline constexpr Cheat cheats[] = {
      "Recreates a black-and-white tube television.", "Discover the Ridgway"},
 
     {Group::Hidden, 0x5469BC9C, "Super Jump", "DUUDUDUDUU",
-     "Hidden, unverified. Intended to jump ten times higher and prevent fall damage.", "50 vehicle jumps of at least 15 m over a drawbridge"},
+     "No effect in VODKA testing. Intended to jump ten times higher and prevent fall damage.", "50 vehicle jumps of at least 15 m over a drawbridge"},
 };
 
 inline constexpr size_t standardCount = 61;

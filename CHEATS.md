@@ -101,6 +101,8 @@ For manual entry, close Kerosene, open the in-game phone, hold **LB + RB** or **
 
 | Cheat | Effect | D-pad | Usual challenge |
 | --- | --- | --- | --- |
-| Super Jump | Hidden, unverified. Intended to jump ten times higher and prevent fall damage. | `↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ ↑` | 50 vehicle jumps of at least 15 m over a drawbridge |
+| Super Jump | No effect in VODKA testing. Intended to jump ten times higher and prevent fall damage. | `↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ ↑` | 50 vehicle jumps of at least 15 m over a drawbridge |
 
-The 61 standard entries follow [Polygon's list](https://www.polygon.com/gta-6-cheat-codes-list-unlock/). The full sequences and missing challenge details were cross-checked with [Leonidapedia](https://www.leonidapedia.wiki/cheats/) and [EizoVoid's game ID map](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/blob/main/src/cheats.csv). [Super Jump](https://leonidapedia.wiki/easter-eggs/new-a-62nd-cheat-super-jump-is-fully-built-but-left-out-of-the-progress-menu) is an extra, hidden entry. It may do nothing.
+`+ Jump` means the game reports the hidden record as unlocked. Cheat Deck sent the code on VODKA, but the effect did not activate.
+
+The 61 standard entries follow [Polygon's list](https://www.polygon.com/gta-6-cheat-codes-list-unlock/). The full sequences and missing challenge details were cross-checked with [Leonidapedia](https://www.leonidapedia.wiki/cheats/) and [EizoVoid's game ID map](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/blob/main/src/cheats.csv). [Super Jump](https://leonidapedia.wiki/easter-eggs/new-a-62nd-cheat-super-jump-is-fully-built-but-left-out-of-the-progress-menu) is an extra, hidden entry.

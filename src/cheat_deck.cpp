@@ -8,7 +8,7 @@
 
 #define DECK_ID "kerosene-cheat-deck"
 #define DECK_NAME "Cheat Deck"
-#define DECK_VERSION "0.1.0"
+#define DECK_VERSION "0.1.1"
 constexpr uint32_t minimumApi = 1; // API 1.1 menus. Use the 1.3 hotkeys when present.
 
 namespace {

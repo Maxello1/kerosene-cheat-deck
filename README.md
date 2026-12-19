@@ -1,21 +1,21 @@
 # Cheat Deck for Kerosene
 
-Unlock GTA VI's story-mode cheat menu and all 61 standard cheats in one press. Search by name, effect or button sequence. Highlight a cheat to see what it does and select it to have Cheat Deck enter the code on the game phone. A separate **Hidden Cheat** page includes the experimental Super Jump.
+Unlock GTA VI's story-mode cheat menu and **all 61 standard cheats** in one press, even before the credits. You can skip the usual challenges without changing your challenge progress. Search by name, effect or button sequence. Highlight a cheat for its description, then select it to have Cheat Deck enter the code on the in-game phone.
 
-[**Download Cheat Deck v0.1.0**](https://github.com/Maxello1/kerosene-cheat-deck/releases/download/v0.1.0/CheatDeck-v0.1.0.zip) · [SHA-256](https://github.com/Maxello1/kerosene-cheat-deck/releases/download/v0.1.0/CheatDeck-v0.1.0.zip.sha256) · [Browse all effects, codes and challenges](CHEATS.md)
+[**Download Cheat Deck v0.1.1**](https://github.com/Maxello1/kerosene-cheat-deck/releases/download/v0.1.1/CheatDeck-v0.1.1.zip) · [Release notes](https://github.com/Maxello1/kerosene-cheat-deck/releases/tag/v0.1.1) · [SHA-256](https://github.com/Maxello1/kerosene-cheat-deck/releases/download/v0.1.1/CheatDeck-v0.1.1.zip.sha256) · [All effects, codes and challenges](CHEATS.md)
 
-> **Preview build.** Tested offline with simulated unlocks and phone input. Live unlocks, the game's menu refresh and code acceptance still need in-game verification.
->
-> **Make a separate manual save first.** The early-access flag can reveal other post-story menus. An autosave or manual save may keep that flag and any unlocks. Using a cheat can disable saving and achievements for the session. Keep the original save untouched.
+> [!WARNING]
+> **Use a separate manual save.** The early-access flag can reveal other post-story menus. Autosaves and manual saves may keep those changes. Using a cheat can disable saving and achievements for the session.
 
 ## Install
 
-Requires Windows x64, GTA VI **Xbox Series 1.0.2.1** in offline story mode, and [Kerosene](https://kerosene.gg/download/) with ViceHook. Built with [Kerosene 0.13.5-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.5-alpha) and its [add-on API 1.3](https://kerosene.gg/docs/addons/). The main menus support API 1.1 and newer.
+Requires Windows x64, GTA VI **Xbox Series 1.0.2.1** in offline story mode, and Kerosene with ViceHook. Built with [Kerosene 0.13.5-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.5-alpha) and its [add-on API 1.3](https://kerosene.gg/docs/addons/). The main menus support API 1.1 and newer.
 
-1. Close the game and unzip the download.
-2. Copy `mods/CheatDeck.asi` into the folder containing `Kerosene.asi` and `ViceHook.dll`. On VODKA or Larp, that is the emulator's `mods` folder.
+1. Close the game. If you need Kerosene, install it with ViceHook first. For VODKA use the **larp** ZIP from the [Kerosene release](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.5-alpha).
+2. Extract **CheatDeck-v0.1.1.zip**. Copy `mods/CheatDeck.asi` into the folder containing `Kerosene.asi` and `ViceHook.dll`. On VODKA or Larp, that is the emulator's `mods` folder. If updating, replace the previous `CheatDeck.asi`.
 3. Load your spare save and enter free roam as Jason or Lucia.
 4. Open Kerosene with **F4** on VODKA or Larp, or **RB + D-pad Left** on a controller. Choose **Addons → Cheat Deck → Unlock Menu + All Cheats**.
+5. Check **Last Check** for `61/61`. Search for `tank`, highlight **Hauners Rhino Tank** and press **Enter** or **A** to send the code. Give the phone time to finish.
 
 To uninstall, close the game and remove `CheatDeck.asi`. Removing the file leaves saved progress as it is.
 
@@ -23,7 +23,13 @@ To uninstall, close the game and remove `CheatDeck.asi`. Removing the file leave
 
 **Unlock Menu + All Cheats** sets the shared early-access flag and each individual unlock bit. You can try it before the credits with no challenge progress. For example, the Rhino normally requires all Survival challenges and the LAZER requires all 80 challenges. The add-on asks for neither. It leaves challenge progress and mission completion alone.
 
-The add-on verifies each bit with the game's unlock check. Whether the phone has any additional conditions on Xbox is still unconfirmed. Free roam, a usable phone and the right situation for the effect still matter.
+The add-on verifies each bit with the game's unlock check. Free roam, a usable phone and the right situation for the effect still matter. Unlocking the full list can cause a brief pause.
+
+## VODKA test results
+
+The in-game test of v0.1.0 on VODKA with Kerosene 0.13.5-alpha showed **61/61** standard cheats unlocked. Cheat Deck finished 16 phone entries across eight different cheats. Individual effects still need checking in game. Version 0.1.1 keeps the same unlock and phone logic and updates the in-game help and installation guide.
+
+**Known issue — Super Jump.** This extra [hidden cheat](CHEATS.md#hidden-cheat) had no effect in the VODKA test. `+ Jump` means its record was unlocked. It is separate from the 61 standard cheats.
 
 ## Run a cheat
 
@@ -44,7 +50,9 @@ Choose a category or **Search All Cheats**. Try `ammo`, `tank` or `neon`. Press 
 - **Code sent** means the input sequence finished. Check GTA's own message or the effect before repeating it.
 - Return to free roam, close other phone apps, open the phone home screen and try again. A cheat that repairs a vehicle needs you inside one. Boats need nearby water.
 - For manual entry, close Kerosene, open the phone, hold **LB + RB** or **L1 + R1**, and tap the [D-pad sequence](CHEATS.md). Each letter means Up, Down, Left or Right.
-- If the game layout is unrecognized, edits are disabled. Check the game build and `ViceHook.log`. Super Jump is absent from the normal Progress list and may have no effect.
+- If the game layout is unrecognized, edits are disabled. Check the game build and `ViceHook.log`.
+
+[Report a problem](https://github.com/Maxello1/kerosene-cheat-deck/issues/new) with the cheat name, emulator, game build, Kerosene version, **Last Check** result and what happened. Remove personal paths from any log snippets.
 
 ## Build and test
 
