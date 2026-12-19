@@ -1,0 +1,28 @@
+Cheat Deck 0.1.0 for Kerosene
+GTA VI offline story mode, Xbox Series build 1.0.2.1, Windows x64
+
+This is a preview tested with simulated game inputs. Use a separate manual save.
+Unlocking can expose other post-story menus and may persist if you save.
+Running a cheat can disable saving and achievements for the session.
+
+1. Close the game and unzip this file.
+2. Copy mods\CheatDeck.asi next to Kerosene.asi and ViceHook.dll.
+   On VODKA or Larp this is the mods folder beside the emulator.
+3. Start story mode and enter free roam as Jason or Lucia.
+4. Open Kerosene (F4 on VODKA or Larp, or RB + D-pad Left).
+   Go to Addons > Cheat Deck > Unlock Menu + All Cheats.
+5. Pick a category or Search All Cheats. Highlight a cheat for its effect.
+   Select it with Enter or controller A. Let the phone finish the code.
+   To cancel partway through, select the same row again.
+
+"Code sent" means the input finished. Check the game for the effect.
+If automatic entry fails, open the phone first and retry. For manual entry
+close Kerosene, open the phone, hold LB + RB and use the D-pad sequence.
+U = Up    D = Down    L = Left    R = Right
+
+Unlocks & Controls > Restore Unlocks can undo this session's unlock edits
+while the same save is loaded. It cannot remove active effects, reverse
+a save on disk or re-enable saving. Reload your untouched save for that.
+
+To uninstall, close the game and remove CheatDeck.asi.
+https://github.com/Maxello1/kerosene-cheat-deck
